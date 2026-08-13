@@ -1,4 +1,2 @@
-pandas
-streamlit
-selenium
-google-colab-selenium
+pandas>=2.0,<3
+streamlit>=1.37,<2
